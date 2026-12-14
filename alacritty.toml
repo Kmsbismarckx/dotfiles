@@ -1,31 +1,27 @@
+# ~/.config/alacritty.toml — minimal config (Meslo NF + Tokyo Night)
 
-# ~/.config/alacritty.toml — minimal config (Meslo Nerd Font + Tokyo Night)
+[env]
+TERM = "xterm-256color"
 
 [window]
 padding = { x = 10, y = 10 }
+dynamic_padding = true
 resize_increments = true
+decorations = "Buttonless"
+option_as_alt = "Both"
 
 [scrolling]
 history = 20000
+multiplier = 3
 
 [font]
 size = 16
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
 
-[font.normal]
-family = "MesloLGS Nerd Font"
-style = "Regular"
-
-[font.bold]
-family = "MesloLGS Nerd Font"
-style = "Bold"
-
-[font.italic]
-family = "MesloLGS Nerd Font"
-style = "Italic"
-
-[font.bold_italic]
-family = "MesloLGS Nerd Font"
-style = "Bold Italic"
+offset = { x = 0, y = 2 }
 
 [selection]
 save_to_clipboard = true
@@ -38,6 +34,9 @@ duration = 0
 
 [terminal]
 shell = { program = "/bin/zsh", args = ["-l"] }
+
+[colors]
+draw_bold_text_with_bright_colors = true
 
 [colors.primary]
 background = "#1a1b26"
