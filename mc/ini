@@ -1,0 +1,9 @@
+[Midnight-Commander]
+skin=dracula
+auto_save_setup=0
+mouse_support=1
+navigate_with_arrows=1
+use_internal_edit=0
+clear_before_exec=1
+verbose_operation=1
+confirm_delete=1
